@@ -1,0 +1,38 @@
+-- Ch7 join example
+    ['name', 'title', 'grade']
+    ('Asha', 'Databases', 'A')
+    ('Meera', 'Databases', 'B')
+    ('Meera', 'Compilers', 'A')
+-- Ch7 GROUP BY / HAVING
+    ['dept', 'students', 'avg_cgpa']
+    ('CSE', 2, 8.85)
+-- Ch7 window function RANK
+    ['name', 'dept', 'cgpa', 'rank_in_dept']
+    ('Meera', 'CSE', 9.1, 1)
+    ('Asha', 'CSE', 8.6, 2)
+    ('Ravi', 'ECE', 7.9, 1)
+-- Ch7 CHECK constraint enforced: CHECK constraint failed: cgpa BETWEEN 0 AND 10
+-- T42 NULL comparisons
+    ['NULL = NULL', 'NULL IS NULL']
+    (None, 1)
+-- T43 NOT IN with NULL in list (expect 0)
+    ['COUNT(*)']
+    (0,)
+-- T44 COUNT(*), COUNT(value), AVG(value)
+    ['COUNT(*)', 'COUNT(value)', 'AVG(value)']
+    (3, 2, 1.5)
+-- T45 LEFT JOIN + WHERE on right table (expect Asha only)
+    ['name']
+    ('Asha',)
+-- T45 fix: condition in ON clause (Ravi kept)
+    ['name', 'score']
+    ('Asha', 80)
+    ('Ravi', None)
+-- Ch7 second highest salary (expect 200)
+    ['MAX(salary)']
+    (200,)
+-- Ch7 RANK vs DENSE_RANK on 90,90,80 (expect 1,1,3 and 1,1,2)
+    ['v', 'r', 'd']
+    (90, 1, 1)
+    (90, 1, 1)
+    (80, 3, 2)

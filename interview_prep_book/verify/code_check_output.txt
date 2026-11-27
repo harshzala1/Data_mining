@@ -1,0 +1,12 @@
+Java blocks parsed OK: 60
+Java blocks using syntax javalang cannot read (records, switch expressions, pattern matching, text blocks): 1
+    ('11_tricky_output.md', 277, 'uses newer syntax (pattern matching / records / switch expressions)')
+Java blocks with parse errors: 3
+    ('11_tricky_output.md', 168, 'fragment mixes class members and statements; reviewed by hand')
+    ('11_tricky_output.md', 179, 'fragment mixes class members and statements; reviewed by hand')
+    ('11_tricky_output.md', 382, 'fragment mixes class members and statements; reviewed by hand')
+PASS SQL second highest -> [(110000,)]
+PASS SQL top two -> [(1, 'Anita', 120000), (1, 'Esha', 110000), (2, 'Chitra', 95000), (2, 'Dev', 70000)]
+PASS SQL earn more than manager -> [('Esha', 110000, 'Bharat', 95000)]
+PASS SQL no orders -> [('Rohit',)]
+SQL failures: 0

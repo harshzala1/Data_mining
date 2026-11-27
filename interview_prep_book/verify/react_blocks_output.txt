@@ -1,0 +1,24 @@
+PASS compiles: 08_react.md block 0
+PASS compiles: 08_react.md block 1
+PASS compiles: 08_react.md block 2
+PASS compiles: 12_coding_problems.md block 0
+PASS compiles: 12_coding_problems.md block 1
+PASS compiles: 12_coding_problems.md block 2
+PASS compiles: 12_coding_problems.md block 3
+PASS compiles: 12_coding_problems.md block 4
+PASS P26 todo list renders initial items, one checked and struck through
+      <section><form><input placeholder="New task" value=""/><button type="submit">Add</button></form><ul><li><label><input type="checkbox"/><span style="text-decoration:none">Learn hooks</span></label><but
+PASS P27 search renders every product when query is empty
+      <div><input placeholder="Search products" value=""/><ul><li>Mouse</li><li>Keyboard</li><li>Monitor</li></ul></div>
+PASS P27 useDebounce is exported
+PASS P28 signup form renders with no errors before submit
+      <form noValidate=""><label>Email<input name="email" value=""/></label><label>Password<input type="password" name="password" value=""/></label><button type="submit">Sign up</button></form>
+PASS P29 product list sorted by price ascending by default
+      164,188,212
+PASS P30 counter renders Count: 0
+      <div><p>Count: 0</p><button>-</button><button>+</button><button>Reset</button></div>
+PASS P30 reducer caps at 10
+PASS P30 reducer floors at 0
+PASS P30 reset sets 0
+PASS P30 increment adds 1
+ALL REACT BLOCK CHECKS PASSED
