@@ -1,0 +1,79 @@
+== where_vs_having
+    (1, 3)
+    (2, 2)
+== null_equals
+== null_is
+    ('Priya',)
+== count_star_vs_col
+    (6, 5, 5)
+== not_in_with_null
+== inner_join
+    ('Asha', 'Engineering')
+    ('Ravi', 'Engineering')
+    ('Meera', 'Sales')
+    ('Karan', 'Sales')
+    ('Dev', 'Engineering')
+== left_join_count
+    ('Engineering', 3)
+    ('HR', 0)
+    ('Sales', 2)
+== where_vs_on_outer
+    ('Engineering', 'Asha')
+    ('Engineering', 'Dev')
+    ('HR', None)
+    ('Sales', None)
+== where_after_outer
+    ('Engineering', 'Asha')
+    ('Engineering', 'Dev')
+== self_join_manager
+    ('Asha', None)
+    ('Ravi', 'Asha')
+    ('Meera', 'Asha')
+    ('Karan', 'Meera')
+    ('Priya', 'Asha')
+    ('Dev', 'Asha')
+== second_highest
+    (75000,)
+== rank_vs_dense
+    ('Asha', 90000, 1, 1)
+    ('Dev', 90000, 1, 1)
+    ('Ravi', 75000, 3, 2)
+    ('Karan', 65000, 4, 3)
+    ('Meera', 60000, 5, 4)
+    ('Priya', 50000, 6, 5)
+== top_one_per_dept
+    ('Asha', 1, 90000)
+    ('Karan', 2, 65000)
+== earns_more_than_manager
+    ('Karan',)
+== avg_by_dept
+    ('Engineering', 85000.0)
+    ('Sales', 62500.0)
+== distinct_salaries
+    (90000,)
+    (75000,)
+    (65000,)
+    (60000,)
+    (50000,)
+== top_three_limit
+    ('Asha', 90000)
+    ('Dev', 90000)
+    ('Ravi', 75000)
+CHECK where_vs_having            PASS
+CHECK null_equals                PASS
+CHECK null_is                    PASS
+CHECK count_star_vs_col          PASS
+CHECK not_in_with_null           PASS
+CHECK where_vs_on_outer          PASS
+CHECK where_after_outer          PASS
+CHECK second_highest             PASS
+CHECK earns_more_than_manager    PASS
+CHECK distinct_salaries          PASS
+CHECK rank_vs_dense ranks [(1, 1), (1, 1), (3, 2), (4, 3), (5, 4), (6, 5)]
+CHECK top_one_per_dept [('Asha', 1, 90000), ('Karan', 2, 65000)]
+CHECK practice p1 PASS
+CHECK practice p2 PASS
+CHECK practice p3 PASS
+CHECK practice p4 PASS
+CHECK practice p5 PASS
+FAILURES 0

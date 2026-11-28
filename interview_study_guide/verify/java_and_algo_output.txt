@@ -1,0 +1,55 @@
+JAVA 02_coding.md       line   52  PASS
+JAVA 02_coding.md       line   86  PASS
+JAVA 02_coding.md       line  118  PASS
+JAVA 02_coding.md       line  153  PASS
+JAVA 02_coding.md       line  190  PASS
+JAVA 02_coding.md       line  218  PASS
+JAVA 02_coding.md       line  258  PASS
+JAVA 02_coding.md       line  294  PASS
+JAVA 02_coding.md       line  333  PASS
+JAVA 02_coding.md       line  366  PASS
+JAVA 02_coding.md       line  413  PASS
+JAVA 02_coding.md       line  438  PASS
+JAVA 02_coding.md       line  469  PASS
+JAVA 02_coding.md       line  494  PASS
+JAVA 02_coding.md       line  525  PASS
+JAVA 02_coding.md       line  574  PASS
+JAVA 02_coding.md       line  608  PASS
+JAVA 02_coding.md       line  637  PASS
+JAVA 03_java_oop.md     line   44  PASS
+JAVA 03_java_oop.md     line   96  PASS
+JAVA 03_java_oop.md     line  158  PASS
+JAVA 03_java_oop.md     line  217  PASS
+JAVA 03_java_oop.md     line  277  PASS
+JAVA 03_java_oop.md     line  327  PASS
+JAVA 03_java_oop.md     line  355  PASS
+JAVA 03_java_oop.md     line  423  PASS
+JAVA 03_java_oop.md     line  459  PASS
+JAVA 03_java_oop.md     line  494  PASS
+JAVA 03_java_oop.md     line  536  PASS
+JAVA 03_java_oop.md     line  571  PASS
+JAVA 05_web_stack.md    line  267  PASS
+JAVA 05_web_stack.md    line  297  PASS
+JAVA 05_web_stack.md    line  329  PASS
+JAVA 05_web_stack.md    line  360  PASS
+JAVA 05_web_stack.md    line  371  SKIP javalang has no record syntax; reviewed by reading
+java blocks: 35, syntax failures: 0, skipped (records): 1
+ALGO problem  1 PASS
+ALGO problem  2 PASS
+ALGO problem  3 PASS
+ALGO problem  4 PASS
+ALGO problem  5 PASS
+ALGO problem  6 PASS
+ALGO problem  7 PASS
+ALGO problem  8 PASS
+ALGO problem  9 PASS
+ALGO problem 10 PASS
+ALGO problem 11 PASS
+ALGO problem 12 PASS
+ALGO problem 13 PASS
+ALGO problem 14 PASS
+ALGO problem 15 PASS
+ALGO problem 16 PASS
+ALGO problem 17 PASS
+ALGO problem 18 PASS
+algorithm problems checked: 18, mismatches: 0

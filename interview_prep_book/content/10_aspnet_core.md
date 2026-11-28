@@ -119,7 +119,7 @@ Inject `ILogger<T>` to write structured logs; the category is the class name. Us
 
 Database and network calls should use `async` and `await` so that the thread is released while waiting. Pass the `CancellationToken` from the request into service and EF Core calls, so work stops when the client disconnects. Do not block with `.Result` or `.Wait()`, which can deadlock in some hosting environments and waste threads.
 
-> **Real-World Example:** A hospital appointment API uses a `ScheduleService` registered as scoped, so each request gets its own `SchoolContext`-style `DbContext`. A background health-check endpoint is registered with `AddHealthChecks()` and polled by the load balancer. When the database is down, the health endpoint returns `503`, and traffic is routed to healthy instances. The team reviews the logs written through `ILogger`, using the appointment ID as a structured property.
+> **Real-World Example:** A hospital appointment API uses a `ScheduleService` registered as scoped, so each request gets its own `DbContext`. A background health-check endpoint is registered with `AddHealthChecks()` and polled by the load balancer. When the database is down, the health endpoint returns `503`, and traffic is routed to healthy instances. The team reviews the logs written through `ILogger`, using the appointment ID as a structured property.
 
 > **Common Mistake:** Registering a `DbContext` or other scoped service as a singleton. The context is then shared by concurrent requests, which is not thread-safe, and causes random errors. Let the framework manage the lifetime.
 

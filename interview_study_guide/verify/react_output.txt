@@ -1,0 +1,7 @@
+JSX Counter: compiles, renders "Clicked 0 times"
+JSX Title: compiles, renders "Add"
+JSX Cart: compiles, renders "0"
+JSX StudentList: compiles, renders "AshaRavi"
+JSX SearchBox: compiles, renders "You typed:"
+TRAP: items.length && ... with [] renders "0"
+react blocks: 5, failures: 0
